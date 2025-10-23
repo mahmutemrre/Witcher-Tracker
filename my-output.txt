@@ -1,0 +1,28 @@
+>> New bestiary entry added: Harpy
+>> New bestiary entry added: Drowner
+>> New bestiary entry added: Bruxa
+>> New bestiary entry added: Wraith
+>> New alchemy formula obtained: Black Blood
+>> New alchemy formula obtained: Full Moon
+>> Alchemy ingredients obtained
+>> Geralt defeats Harpy
+>> Geralt defeats Drowner
+>> 1 Drowner, 1 Harpy
+>> Geralt is unprepared and barely escapes with his life
+>> Geralt is unprepared and barely escapes with his life
+>> Trade successful
+>> Not enough trophies
+>> Alchemy item created: Black Blood
+>> Alchemy item created: Full Moon
+>> 6
+>> 1
+>> 2 Aether, 1 Albedo
+>> Black Blood
+>> Not enough trophies
+>> No formula for Samum
+>> INVALID
+>> None
+>> INVALID
+>> INVALID
+>> INVALID
+>> 
